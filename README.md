@@ -1,0 +1,1 @@
+This repository contains some Numerical Methods programs that I practiced during my Numerical Methods Lab course.
